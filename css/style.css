@@ -122,3 +122,67 @@ h3 { font-size: 1.15rem; margin-bottom: 10px; }
   transform: none;
   white-space: nowrap;
 }
+
+/* Multi-page website styles */
+
+.page-hero {
+  padding: 65px 0 35px;
+  background: linear-gradient(135deg, #fff, #f3f7ff);
+  text-align: center;
+}
+
+.page-content {
+  min-height: 55vh;
+  padding: 65px 0 85px;
+}
+
+.page-card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: 28px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow);
+}
+
+.page-card p {
+  margin-top: 8px;
+}
+
+.page-card a {
+  color: var(--blue);
+  font-weight: 700;
+}
+
+.page-card a:hover {
+  text-decoration: underline;
+}
+
+.nav-links a.active {
+  color: var(--blue);
+}
+
+@media (max-width: 680px) {
+  .page-hero {
+    padding: 45px 0 25px;
+  }
+
+  .page-content {
+    padding: 40px 0 60px;
+  }
+
+  .page-card {
+    padding: 22px;
+  }
+}
+/* Make the Send Me a Mail button clearly visible */
+.page-card a.button.primary {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: 1px solid #2563eb;
+}
+
+.page-card a.button.primary:hover {
+  background-color: #1d4ed8;
+  color: #ffffff;
+}
