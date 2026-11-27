@@ -186,3 +186,57 @@ h3 { font-size: 1.15rem; margin-bottom: 10px; }
   background-color: #1d4ed8;
   color: #ffffff;
 }
+
+/* Contact Form Styling */
+#contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+#contactForm label {
+  display: block;
+  font-weight: 600;
+  color: #14213d;
+  margin-top: 8px;
+}
+
+#contactForm input,
+#contactForm textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #d6deeb;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #14213d;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+#contactForm textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+#contactForm input:focus,
+#contactForm textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+#contactForm button {
+  align-self: flex-start;
+  cursor: pointer;
+}
+
+#contactForm button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+#formStatus {
+  font-weight: 600;
+  margin-top: 8px;
+}
