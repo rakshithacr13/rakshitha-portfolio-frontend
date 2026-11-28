@@ -93,4 +93,4 @@ portfolio-frontend/
 
 ---
 
-*This portfolio represents my academic journey, projects, skills, and continuous learning in computer science and software development.*
+
