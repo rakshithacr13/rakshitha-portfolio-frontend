@@ -146,6 +146,7 @@ textarea:focus-visible {
 }
 
 .nav-links a:hover {
+  transform: translateY(-1px);
   color: white;
   background: rgba(255, 255, 255, .1);
 }
@@ -295,7 +296,6 @@ h3 {
   grid-column: 1;
   width: 100%;
   max-width: 560px;
-  animation: rise-in .7s both;
 }
 
 .hero .eyebrow {
@@ -428,7 +428,6 @@ h3 {
   margin-right: -130px;
   isolation: isolate;
   pointer-events: none;
-  animation: rise-in .8s .08s both;
 }
 
 .portrait-wrap::before {
@@ -487,6 +486,16 @@ h3 {
   content: "";
 }
 
+.motion-pending {
+  opacity: 0;
+  transform: translateY(18px);
+}
+
+.motion-photo-pending {
+  opacity: 0;
+  transform: translateY(12px) scale(.97);
+}
+
 .page-hero {
   position: relative;
   overflow: hidden;
@@ -516,7 +525,6 @@ h3 {
 .page-hero .container {
   position: relative;
   z-index: 1;
-  animation: rise-in .55s both;
 }
 
 .page-hero .eyebrow {
@@ -598,7 +606,6 @@ h3 {
 .about-card {
   position: relative;
   padding: clamp(25px, 4vw, 38px);
-  animation: rise-in .55s both;
 }
 
 .about-card-featured {
@@ -606,14 +613,6 @@ h3 {
   background:
     radial-gradient(circle at 95% 0, rgba(74, 112, 244, .09), transparent 32%),
     white;
-}
-
-.interest-card {
-  animation-delay: .08s;
-}
-
-.career-card {
-  animation-delay: .14s;
 }
 
 .about-card p {
@@ -666,15 +665,6 @@ h3 {
   padding: 27px 32px;
   text-align: left;
   transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
-  animation: rise-in .55s both;
-}
-
-.education-card:nth-child(2) {
-  animation-delay: .08s;
-}
-
-.education-card:nth-child(3) {
-  animation-delay: .16s;
 }
 
 .education-card::before {
@@ -747,19 +737,6 @@ h3 {
   min-height: 230px;
   padding: 25px;
   transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
-  animation: rise-in .55s both;
-}
-
-.skill-card:nth-child(2) {
-  animation-delay: .06s;
-}
-
-.skill-card:nth-child(3) {
-  animation-delay: .12s;
-}
-
-.skill-card:nth-child(4) {
-  animation-delay: .18s;
 }
 
 .skill-card::after {
@@ -822,12 +799,6 @@ h3 {
   overflow: hidden;
   padding: 25px;
   transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
-  animation: rise-in .55s both;
-}
-
-.project-card:nth-child(2),
-.certificate-card:nth-child(even) {
-  animation-delay: .08s;
 }
 
 .project-preview {
@@ -1077,25 +1048,6 @@ h3 {
   gap: 18px;
 }
 
-.contact-intro-card,
-.contact-links-card,
-.contact-email-card,
-.contact-form-card {
-  animation: rise-in .55s both;
-}
-
-.contact-links-card {
-  animation-delay: .08s;
-}
-
-.contact-email-card {
-  animation-delay: .14s;
-}
-
-.contact-form-card {
-  animation-delay: .06s;
-}
-
 .contact-intro-card .button {
   margin-top: 21px;
 }
@@ -1230,15 +1182,6 @@ h3 {
   color: #d5def3;
   font-weight: 700;
   white-space: nowrap;
-}
-
-@keyframes rise-in {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
 }
 
 @media (max-width: 1080px) {
