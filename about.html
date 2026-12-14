@@ -22,7 +22,7 @@
 
       <ul class="nav-links" id="navLinks">
         <li><a href="index.html">Home</a></li>
-        <li><a class="active" href="about.html">About</a></li>
+        <li><a class="active" href="about.html" aria-current="page">About</a></li>
         <li><a href="education.html">Education</a></li>
         <li><a href="skills.html">Skills</a></li>
         <li><a href="projects.html">Projects</a></li>
@@ -42,10 +42,10 @@
       </div>
     </section>
 
-    <section class="page-content">
-      <div class="container narrow">
+    <section class="page-content about-content">
+      <div class="container about-grid">
 
-        <article class="page-card">
+        <article class="page-card about-card about-card-featured">
           <h2>Who Am I?</h2>
           <p>
             I am pursuing a Bachelor of Engineering in Computer Science
@@ -59,16 +59,18 @@
           </p>
         </article>
 
-        <article class="page-card">
+        <article class="page-card about-card interest-card">
           <h2>My Interests</h2>
-          <p>Programming and problem solving</p>
-          <p>Web development</p>
-          <p>Artificial Intelligence</p>
-          <p>Data Analytics</p>
-          <p>Learning new technologies</p>
+          <ul class="interest-list">
+            <li>Programming and problem solving</li>
+            <li>Web development</li>
+            <li>Artificial Intelligence</li>
+            <li>Data Analytics</li>
+            <li>Learning new technologies</li>
+          </ul>
         </article>
 
-        <article class="page-card">
+        <article class="page-card about-card career-card">
           <h2>My Career Goal</h2>
           <p>
             My goal is to strengthen my technical knowledge, gain
@@ -83,8 +85,19 @@
   </main>
 
   <footer class="footer">
-    <div class="container">
-      <p>© <span id="year"></span> Rakshitha C R. Built with HTML, CSS and JavaScript.</p>
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <a class="footer-brand" href="index.html">Rakshitha C R<span>.</span></a>
+        <p class="footer-note">Computer Science &amp; Engineering student · Learning, building and growing</p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/rakshitha-c-r-27858b335" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://github.com/rakshithacr13" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Rakshitha C R. Built with HTML, CSS and JavaScript.</p>
+        <a href="index.html">Back to home ↑</a>
+      </div>
     </div>
   </footer>
 

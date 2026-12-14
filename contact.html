@@ -36,7 +36,7 @@
         <li><a href="skills.html">Skills</a></li>
         <li><a href="projects.html">Projects</a></li>
         <li><a href="certifications.html">Certifications</a></li>
-        <li><a class="active" href="contact.html">Contact</a></li>
+        <li><a class="active" href="contact.html" aria-current="page">Contact</a></li>
       </ul>
 
     </nav>
@@ -64,10 +64,10 @@
     <!-- Contact Section -->
     <section class="page-content contact-section">
 
-      <div class="container narrow">
+      <div class="container contact-layout">
 
-        <!-- Email Information -->
-        <article class="page-card">
+        <div class="contact-aside">
+          <article class="page-card contact-intro-card">
 
           <h2>Get in Touch</h2>
 
@@ -81,11 +81,24 @@
             Send Me an Email
           </a>
 
-        </article>
+          </article>
+
+          <article class="page-card contact-links-card">
+            <h3>Connect With Me</h3>
+            <div class="contact-social">
+              <a href="https://www.linkedin.com/in/rakshitha-c-r-27858b335" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a href="https://github.com/rakshithacr13" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="page-card contact-email-card">
+            <h3>Email Address</h3>
+            <p><a href="mailto:rakshithacr8088@gmail.com">rakshithacr8088@gmail.com</a></p>
+          </article>
+        </div>
 
         <!-- Contact Form -->
-        <article class="page-card">
-
+        <article class="page-card contact-form-card">
           <h2>Send Me a Message</h2>
 
           <p>
@@ -144,44 +157,6 @@
 
         </article>
 
-        <!-- Social Links -->
-        <article class="page-card">
-
-          <h3>Connect With Me</h3>
-
-          <div class="contact-social">
-
-            <a
-              href="https://www.linkedin.com/in/rakshitha-c-r-27858b335"
-              target="_blank"
-              rel="noopener noreferrer">
-              LinkedIn ↗
-            </a>
-
-            <a
-              href="https://github.com/rakshithacr13"
-              target="_blank"
-              rel="noopener noreferrer">
-              GitHub ↗
-            </a>
-
-          </div>
-
-        </article>
-
-        <!-- Email Address -->
-        <article class="page-card">
-
-          <h3>Email Address</h3>
-
-          <p>
-            <a href="mailto:rakshithacr8088@gmail.com">
-              rakshithacr8088@gmail.com
-            </a>
-          </p>
-
-        </article>
-
       </div>
 
     </section>
@@ -191,13 +166,19 @@
   <!-- Footer -->
   <footer class="footer">
 
-    <div class="container">
-
-      <p>
-        © <span id="year"></span> Rakshitha C R.
-        Built with HTML, CSS and JavaScript.
-      </p>
-
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <a class="footer-brand" href="index.html">Rakshitha C R<span>.</span></a>
+        <p class="footer-note">Computer Science &amp; Engineering student · Learning, building and growing</p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/rakshitha-c-r-27858b335" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://github.com/rakshithacr13" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Rakshitha C R. Built with HTML, CSS and JavaScript.</p>
+        <a href="index.html">Back to home ↑</a>
+      </div>
     </div>
 
   </footer>

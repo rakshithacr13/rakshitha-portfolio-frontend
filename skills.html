@@ -24,7 +24,7 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="education.html">Education</a></li>
-        <li><a class="active" href="skills.html">Skills</a></li>
+        <li><a class="active" href="skills.html" aria-current="page">Skills</a></li>
         <li><a href="projects.html">Projects</a></li>
         <li><a href="certifications.html">Certifications</a></li>
         <li><a href="contact.html">Contact</a></li>
@@ -44,7 +44,7 @@
       </div>
     </section>
 
-    <section class="page-content">
+    <section class="page-content soft-section">
       <div class="container">
 
         <div class="skills-grid">
@@ -52,33 +52,25 @@
           <article class="skill-card">
             <span class="skill-icon">01</span>
             <h3>Programming Languages</h3>
-            <p>Java</p>
-            <p>Python</p>
-            <p>C</p>
+            <div class="skill-list"><span>Java</span></div>
           </article>
 
           <article class="skill-card">
             <span class="skill-icon">02</span>
             <h3>Web Technologies</h3>
-            <p>HTML</p>
-            <p>CSS</p>
-            <p>JavaScript</p>
+            <div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
           </article>
 
           <article class="skill-card">
             <span class="skill-icon">03</span>
             <h3>Development Tools</h3>
-            <p>Visual Studio Code</p>
-            <p>Git</p>
-            <p>GitHub</p>
+            <div class="skill-list"><span>Visual Studio Code</span><span>Git</span><span>GitHub</span></div>
           </article>
 
           <article class="skill-card">
             <span class="skill-icon">04</span>
             <h3>Areas of Learning</h3>
-            <p>Data Analytics</p>
-            <p>Artificial Intelligence</p>
-            <p>Web Development</p>
+            <div class="skill-list"><span>Data Analytics</span><span>Artificial Intelligence</span><span>Web Development</span></div>
           </article>
 
         </div>
@@ -94,8 +86,19 @@
   </main>
 
   <footer class="footer">
-    <div class="container">
-      <p>© <span id="year"></span> Rakshitha C R. Built with HTML, CSS and JavaScript.</p>
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <a class="footer-brand" href="index.html">Rakshitha C R<span>.</span></a>
+        <p class="footer-note">Computer Science &amp; Engineering student · Learning, building and growing</p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/rakshitha-c-r-27858b335" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://github.com/rakshithacr13" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Rakshitha C R. Built with HTML, CSS and JavaScript.</p>
+        <a href="index.html">Back to home ↑</a>
+      </div>
     </div>
   </footer>
 

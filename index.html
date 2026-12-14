@@ -22,7 +22,7 @@
         aria-label="Open navigation" aria-expanded="false">☰</button>
 
       <ul class="nav-links" id="navLinks">
-        <li><a class="active" href="index.html">Home</a></li>
+        <li><a class="active" href="index.html" aria-current="page">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="education.html">Education</a></li>
         <li><a href="skills.html">Skills</a></li>
@@ -36,7 +36,7 @@
 
   <main>
 
-    <section class="hero section">
+    <section class="hero">
       <div class="container hero-grid">
 
         <div class="hero-copy">
@@ -64,16 +64,17 @@
                target="_blank" rel="noopener noreferrer">GitHub ↗</a>
           </div>
 
-        </div>
-
-        <div class="portrait-wrap">
-          <img src="images/profile.jpg"
-               alt="Portrait of Rakshitha C R"
-               class="portrait">
-
           <div class="portrait-caption">
             Learning • Building • Growing
           </div>
+
+        </div>
+
+        <div class="portrait-wrap">
+          <img src="images/profile-selected.jpeg"
+               alt="Portrait of Rakshitha C R"
+               class="portrait"
+               fetchpriority="high">
         </div>
 
       </div>
@@ -82,8 +83,19 @@
   </main>
 
   <footer class="footer">
-    <div class="container">
-      <p>© <span id="year"></span> Rakshitha C R. Built with HTML, CSS and JavaScript.</p>
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <a class="footer-brand" href="index.html">Rakshitha C R<span>.</span></a>
+        <p class="footer-note">Computer Science &amp; Engineering student · Learning, building and growing</p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/rakshitha-c-r-27858b335" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://github.com/rakshithacr13" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Rakshitha C R. Built with HTML, CSS and JavaScript.</p>
+        <a href="index.html">Back to home ↑</a>
+      </div>
     </div>
   </footer>
 
